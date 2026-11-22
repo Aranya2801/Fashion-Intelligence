@@ -1,0 +1,20 @@
+[project]
+name = "aranya-fashion-intelligence"
+version = "0.1.0"
+description = "ARANYA — Personalized Multimodal Fashion Intelligence & Virtual Styling System"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+pythonpath = [".", "backend"]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501", "E731", "B008", "E702", "E741", "B905", "UP042", "B023", "B007"]
