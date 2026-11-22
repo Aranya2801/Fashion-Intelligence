@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect width="1200" height="760" fill="#f4f1ea"/>
+  <text x="40" y="58" font-family="Didot, Bodoni 72, Times New Roman, serif" font-size="34" fill="#141414" letter-spacing="6">ARANYA</text>
+  <text x="40" y="84" font-size="12" fill="#8a857c" letter-spacing="3">PERSONALIZED MULTIMODAL FASHION INTELLIGENCE — SYSTEM ARCHITECTURE</text>
+  <line x1="40" y1="104" x2="1160" y2="104" stroke="#141414"/>
+
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#141414"/></marker>
+    <style>
+      .box{fill:#fff;stroke:#141414;stroke-width:1}
+      .dark{fill:#141414}
+      .t{font-size:14px;fill:#141414}
+      .tw{font-size:14px;fill:#f4f1ea}
+      .s{font-size:11px;fill:#3a3a38}
+      .sw{font-size:11px;fill:#cfcac0}
+      .h{font-size:10px;fill:#8a857c;letter-spacing:2.5px}
+      .ln{stroke:#141414;stroke-width:1;fill:none;marker-end:url(#a)}
+    </style>
+  </defs>
+
+  <!-- column labels -->
+  <text class="h" x="40" y="136">INPUTS</text>
+  <text class="h" x="250" y="136">PERCEPTION</text>
+  <text class="h" x="520" y="136">PERSONAL FASHION DNA</text>
+  <text class="h" x="790" y="136">REASONING &amp; RANKING</text>
+  <text class="h" x="1010" y="136">EXPERIENCE</text>
+
+  <!-- inputs -->
+  <rect class="box" x="40" y="152" width="170" height="64"/><text class="t" x="54" y="178">Body photos</text><text class="s" x="54" y="198">front · side · back</text>
+  <rect class="box" x="40" y="230" width="170" height="64"/><text class="t" x="54" y="256">Face photos</text><text class="s" x="54" y="276">daylight, 1–4 images</text>
+  <rect class="box" x="40" y="308" width="170" height="64"/><text class="t" x="54" y="334">ONE garment photo</text><text class="s" x="54" y="354">the main interaction</text>
+  <rect class="box" x="40" y="386" width="170" height="64"/><text class="t" x="54" y="412">Preferences &amp; chat</text><text class="s" x="54" y="432">declared + natural language</text>
+  <rect class="box" x="40" y="464" width="170" height="64"/><text class="t" x="54" y="490">Location</text><text class="s" x="54" y="510">→ Open-Meteo weather</text>
+
+  <!-- perception -->
+  <rect class="box" x="250" y="152" width="230" height="64"/><text class="t" x="264" y="178">Pose + segmentation</text><text class="s" x="264" y="198">MediaPipe · silhouette breadths · fusion</text>
+  <rect class="box" x="250" y="230" width="230" height="64"/><text class="t" x="264" y="256">Colour engine</text><text class="s" x="264" y="276">Shades-of-Grey · CIELAB · ITA° · ΔE00</text>
+  <rect class="box" x="250" y="308" width="230" height="86"/><text class="t" x="264" y="334">Garment vision</text><text class="s" x="264" y="354">measured: mask · Lab k-means · pattern</text><text class="s" x="264" y="372">perceived: Claude (enum schema +</text><text class="s" x="264" y="388">confidence, ask if &lt; 0.60)</text>
+  <rect class="box" x="250" y="408" width="230" height="64"/><text class="t" x="264" y="434">NL preference parser</text><text class="s" x="264" y="454">rules + Claude tool use</text>
+  <rect class="box" x="250" y="486" width="230" height="64"/><text class="t" x="264" y="512">Embeddings</text><text class="s" x="264" y="532">attr-64 · OpenCLIP-512 · pgvector</text>
+
+  <!-- DNA -->
+  <rect class="dark" x="520" y="152" width="230" height="400"/>
+  <text class="tw" x="536" y="182">A · Physical</text><text class="sw" x="536" y="200">ratios, frame — never touched by feedback</text>
+  <text class="tw" x="536" y="236">B · Colour</text><text class="sw" x="536" y="254">skin/hair Lab, undertone, palette tiers</text>
+  <text class="tw" x="536" y="290">C · Style (declared)</text><text class="sw" x="536" y="308">aesthetics, fits, avoid lists</text>
+  <text class="tw" x="536" y="344">D · Wardrobe</text><text class="sw" x="536" y="362">garments + per-attribute provenance</text>
+  <text class="tw" x="536" y="398">E · Context</text><text class="sw" x="536" y="416">city, climate, occasions</text>
+  <text class="tw" x="536" y="452">F · Learned preferences</text><text class="sw" x="536" y="470">Bayesian probit (ADF), versioned</text>
+  <text class="sw" x="536" y="520">every field: value · confidence ·</text><text class="sw" x="536" y="536">source · uncertainty · user override</text>
+
+  <!-- reasoning -->
+  <rect class="box" x="790" y="152" width="190" height="64"/><text class="t" x="804" y="178">Knowledge layer</text><text class="s" x="804" y="198">58 garments · 16 aesthetics</text>
+  <rect class="box" x="790" y="230" width="190" height="86"/><text class="t" x="804" y="256">Explainable scorer</text><text class="s" x="804" y="276">body · colour · style · occasion</text><text class="s" x="804" y="292">weather · preference · wardrobe</text><text class="s" x="804" y="308">evidence per rule</text>
+  <rect class="box" x="790" y="330" width="190" height="64"/><text class="t" x="804" y="356">Generator</text><text class="s" x="804" y="376">beam search · MMR diversity</text>
+  <rect class="box" x="790" y="408" width="190" height="64"/><text class="t" x="804" y="434">Why-Not · Gap analysis</text><text class="s" x="804" y="454">minimal edits · marginal coverage</text>
+  <rect class="box" x="790" y="486" width="190" height="64"/><text class="t" x="804" y="512">Stylist agent</text><text class="s" x="804" y="532">Claude + tools (no invented facts)</text>
+
+  <!-- experience -->
+  <rect class="box" x="1010" y="152" width="150" height="86"/><text class="t" x="1024" y="178">5 looks</text><text class="s" x="1024" y="198">scores + breakdown</text><text class="s" x="1024" y="214">why it works</text><text class="s" x="1024" y="230">style vs comfort</text>
+  <rect class="box" x="1010" y="252" width="150" height="64"/><text class="t" x="1024" y="278">Why not?</text><text class="s" x="1024" y="298">issues + better swap</text>
+  <rect class="box" x="1010" y="330" width="150" height="64"/><text class="t" x="1024" y="356">Wardrobe</text><text class="s" x="1024" y="376">gaps · similar items</text>
+  <rect class="box" x="1010" y="408" width="150" height="64"/><text class="t" x="1024" y="434">Feedback</text><text class="s" x="1024" y="454">♥ · like · dislike · never</text>
+  <rect class="box" x="1010" y="486" width="150" height="64" stroke-dasharray="4 3"/><text class="t" x="1024" y="512">Virtual try-on</text><text class="s" x="1024" y="532">interface only (future)</text>
+
+  <!-- arrows -->
+  <path class="ln" d="M210 184 H248"/><path class="ln" d="M210 262 H248"/><path class="ln" d="M210 340 H248"/><path class="ln" d="M210 418 H248"/>
+  <path class="ln" d="M480 184 H518"/><path class="ln" d="M480 262 H518"/><path class="ln" d="M480 350 H518"/><path class="ln" d="M480 440 H518"/><path class="ln" d="M480 518 H518"/>
+  <path class="ln" d="M125 528 V 578 H 770 V 524 H 788"/>
+  <path class="ln" d="M750 270 H788"/><path class="ln" d="M750 362 H788"/><path class="ln" d="M750 440 H788"/><path class="ln" d="M750 518 H788"/>
+  <path class="ln" d="M885 216 V228"/><path class="ln" d="M885 316 V328"/>
+  <path class="ln" d="M980 195 H1008"/><path class="ln" d="M980 284 H1008"/><path class="ln" d="M980 362 H1008"/><path class="ln" d="M980 440 H1008"/>
+  <path class="ln" d="M1160 440 C 1192 440 1192 612 1100 612 L 650 612 Q 640 612 640 602 L 640 556"/>
+  <text class="s" x="660" y="634">feedback → ADF update (preference model only)</text>
+
+  <!-- footer band -->
+  <line x1="40" y1="680" x2="1160" y2="680" stroke="#d6d0c4"/>
+  <text class="s" x="40" y="706">Next.js 15 · TypeScript · Tailwind v4</text>
+  <text class="s" x="320" y="706">FastAPI · Pydantic · SQLAlchemy 2 · Alembic</text>
+  <text class="s" x="640" y="706">PostgreSQL 16 + pgvector (HNSW)</text>
+  <text class="s" x="900" y="706">Docker Compose · GitHub Actions CI</text>
+  <text class="h" x="40" y="736">SCORES ARE AN EXPLAINABLE DECISION-SUPPORT FRAMEWORK, NOT OBJECTIVE TRUTH</text>
+</svg>
