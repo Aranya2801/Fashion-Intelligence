@@ -1,0 +1,6 @@
+{
+  "id": "exp_000_llm_baseline",
+  "title": "Baseline LLM recommendation (Claude, no structured profile)",
+  "status": "skipped",
+  "reason": "requires ANTHROPIC_API_KEY; see experiments/llm_baseline.py"
+}

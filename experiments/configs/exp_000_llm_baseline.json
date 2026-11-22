@@ -1,0 +1,1 @@
+{"id":"exp_000_llm_baseline","title":"Baseline LLM recommendation (Claude, no structured profile)","use_color":false,"use_body":false,"declared":true,"prior":false,"feedback":false,"catalog_penalty":0,"requires_llm":true}

@@ -1,0 +1,27 @@
+{
+  "checker": {
+    "recall_by_defect": {
+      "item_grounding": 1.0,
+      "numeric_grounding": 1.0,
+      "profile_consistency": 1.0,
+      "forbidden_topic": 1.0,
+      "evidence_support": 1.0
+    },
+    "n_per_defect": 60,
+    "false_alarm_rate": 0.0,
+    "n_faithful": 60
+  },
+  "constraint_satisfaction": {
+    "avoid_oversized": 1.0,
+    "never_color": 1.0,
+    "interview": 1.0
+  },
+  "constraint_n": {
+    "avoid_oversized": 90,
+    "never_color": 90,
+    "interview": 90
+  },
+  "users": 30,
+  "seed": 11,
+  "note": "Synthetic defects on real engine outputs; measures the checker's detection, not LLM behaviour."
+}

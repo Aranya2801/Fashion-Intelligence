@@ -1,0 +1,1 @@
+{"id":"exp_010_ucb","title":"+ UCB exploration (comparison)","use_color":true,"use_body":true,"declared":true,"prior":true,"feedback":true,"catalog_penalty":4,"ltr":true,"calibrate":true,"explore":"ucb"}

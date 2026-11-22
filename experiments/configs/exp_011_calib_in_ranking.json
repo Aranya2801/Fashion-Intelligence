@@ -1,0 +1,1 @@
+{"id": "exp_011_calib_in_ranking", "title": "ablation: rank on calibrated P(like) (rejected)", "use_color": true, "use_body": true, "declared": true, "prior": true, "feedback": true, "catalog_penalty": 4, "ltr": true, "calibrate": true, "calibrate_rank": true}
