@@ -1,0 +1,38 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      db:
+        image: pgvector/pgvector:pg16
+        env: { POSTGRES_USER: aranya, POSTGRES_PASSWORD: aranya, POSTGRES_DB: aranya_test }
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U aranya" --health-interval 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update && sudo apt-get install -y libgl1
+      - run: pip install -r backend/requirements-dev.txt
+      - run: ruff check ai backend/app experiments tests || true
+      - run: PGPASSWORD=aranya psql -h localhost -U aranya -d aranya_test -c "CREATE EXTENSION IF NOT EXISTS vector"
+      - name: unit + integration (SQLite)
+        run: pytest
+      - name: integration (PostgreSQL + pgvector)
+        env: { TEST_DATABASE_URL: "postgresql+psycopg2://aranya:aranya@localhost:5432/aranya_test" }
+        run: pytest tests/integration
+      - name: migrations up/down
+        env: { DATABASE_URL: "postgresql+psycopg2://aranya:aranya@localhost:5432/aranya_test" }
+        run: cd backend && alembic upgrade head && alembic downgrade base && alembic upgrade head
+  frontend:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: frontend } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run build
