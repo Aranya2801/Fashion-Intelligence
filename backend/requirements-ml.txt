@@ -1,0 +1,4 @@
+# Optional advanced modules (v0.2). Install on a machine that can download model weights.
+torch>=2.3                # neural compatibility model (ai/compat)
+transformers>=4.44        # SegFormer human parsing (ai/vision/parsing.py)
+open_clip_torch>=2.26     # CLIP embeddings + zero-shot attribute verification
