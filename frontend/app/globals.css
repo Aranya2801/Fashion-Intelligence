@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f4f1ea;
+  --color-paper-2: #ebe6dc;
+  --color-ink: #141414;
+  --color-ink-2: #3a3a38;
+  --color-mute: #8a857c;
+  --color-rule: #d6d0c4;
+  --color-accent: #7a5a3a;
+  --color-good: #36533f;
+  --color-warn: #8a4b2a;
+  --font-display: "Didot", "Bodoni 72", "Bodoni Moda", "Playfair Display", "Times New Roman", serif;
+  --font-sans: "Helvetica Neue", "Inter", "Segoe UI", Arial, sans-serif;
+  --font-mono: "SF Mono", "JetBrains Mono", Menlo, monospace;
+}
+
+html, body { background: var(--color-paper); color: var(--color-ink); }
+body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+.display { font-family: var(--font-display); letter-spacing: -0.01em; }
+.eyebrow { font-size: 0.68rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--color-mute); }
+.rule { border-color: var(--color-rule); }
+.fade-in { animation: fade .5s ease both; }
+@keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+::selection { background: var(--color-ink); color: var(--color-paper); }
