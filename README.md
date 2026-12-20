@@ -4,11 +4,15 @@
 <p align="center"><b>Personalized Multimodal Fashion Intelligence &amp; Virtual Styling System</b><br>
 <i>An explainable, body-aware, colour-aware, context-aware and preference-adaptive AI system for personalized fashion recommendation</i></p>
 
+<p align="center"><a href="https://claude.ai/artifact/VdVCVawj7NyNMSA5bmxEp3"><b>Live demo</b></a> · <a href="#quick-start">Run it locally</a></p>
+
 > **"The AI should know the person before recommending the clothes."**
 
 ARANYA builds a persistent **Personal Fashion DNA** — proportions, colouring, declared style, wardrobe, context and a learned preference model, every field with confidence and a user override — and then, from **one photo of one garment**, returns several meaningfully different looks scored and explained *for that person*.
 
 ![Architecture](docs/diagrams/architecture.png)
+
+The [live demo](https://claude.ai/artifact/VdVCVawj7NyNMSA5bmxEp3) runs in the browser with no server behind it. Every score, explanation and stylist reply in it was recorded from this backend for the seeded demo account (`scripts/seed_demo.py`, SQLite, no vision-model key, so the stylist is in offline mode). You can style any wardrobe item or one of six sample garments for any occasion, run Why not? on any pair, triple or one-piece-per-slot outfit, and open the four recorded stylist chats. Uploading your own photos and editing the profile need a local install.
 
 ## Interface
 
