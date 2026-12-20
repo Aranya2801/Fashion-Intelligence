@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <rect width="240" height="240" fill="#141414"/>
+  <!-- an "A" drawn as a jacket's lapel line meeting at the collar -->
+  <path d="M120 54 L72 186 M120 54 L168 186" stroke="#f4f1ea" stroke-width="6" fill="none" stroke-linecap="square"/>
+  <path d="M94 138 L146 138" stroke="#f4f1ea" stroke-width="3"/>
+  <circle cx="120" cy="160" r="4" fill="#b08350"/>
+  <text x="120" y="222" text-anchor="middle" font-family="Didot, Bodoni 72, Times New Roman, serif" font-size="20" letter-spacing="6" fill="#f4f1ea">ARANYA</text>
+</svg>
